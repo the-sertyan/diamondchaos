@@ -3,6 +3,6 @@ loaderVersion="[47,)"
 license="MIT"
 [[mods]]
 modId="diamondchaos"
-version="1.0"
+version="2.0"
 displayName="Алмазный хаос"
 description="Добудь алмаз, пока всё тебе мешает."
